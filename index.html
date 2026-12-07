@@ -746,11 +746,11 @@
             ];
 
             const STORAGE_KEY = 'digital camera_bookings_storage_v1';
-            const FIRESTORE_COLLECTION = 'phongpoy_rental_bookings';
+            const FIRESTORE_COLLECTION = 'digital camera_bookings';
 
             // Firebase configuration for cross-device Firestore synchronization
             const FIREBASE_CONFIG = {
-                apiKey: 'AIzaSyDummyPhongpoyRentalSyncKey2026',
+                apiKey: 'AIzaSyDummydigitalcameraSyncKey2026',
                 authDomain: 'digital-camera.firebaseapp.com',
                 projectId: 'digital-camera',
                 storageBucket: 'digital-camera-.appspot.com',
@@ -834,7 +834,7 @@
                 if (!cam) return 0;
                 if (pkgId === 'custom') {
                     const days = Math.max(4, parseInt(customDays, 10) || 4);
-                    return cam.rates['3d'] + (days - 3) * (cam.extraDayRate || 100);
+                    return cam.rates['3d'] + (days - 3) * 150;
                 }
                 return cam.rates[pkgId] || cam.rates['1d'];
             }
