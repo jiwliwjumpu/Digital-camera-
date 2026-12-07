@@ -555,172 +555,172 @@
 
             // 1. DEDUPLICATED 17 CAMERA MODELS WITH EXACT POSTER RATES & DUAL COLORS
             const RAW_CAMERAS = [
-                {
-                    id: 'ixy30s',
-                    name: 'Canon Ixy 30s',
-                    vibe: 'ดีไซน์สปอร์ตโค้งมน มีให้เลือก 2 สี: สีเงิน และ สีแดง',
-                    bodyColor: '#C91D2E',
-                    colors: [
-                        { name: 'สีเงิน', hex: '#D4D8DF' },
-                        { name: 'สีแดง', hex: '#C91D2E' }
-                    ],
-                    extraDayRate: 110,
-                    rates: { '1d': 299, '2d': 390, '3d': 480 }
-                },
-                {
-                    id: 'ixy10s',
-                    name: 'Canon Ixy 10s',
-                    vibe: 'บอดี้พาสเทลละมุน มีให้เลือก 2 สี: สีเงิน และ สีชมพู',
-                    bodyColor: '#D2B5D8',
-                    colors: [
-                        { name: 'สีเงิน', hex: '#D6D9DF' },
-                        { name: 'สีชมพู', hex: '#D2B5D8' }
-                    ],
-                    extraDayRate: 110,
-                    rates: { '1d': 299, '2d': 390, '3d': 480 }
-                },
-                {
-                    id: 'ixy510is',
-                    name: 'Canon Ixy 510is',
-                    vibe: 'โทนละมุนสไตล์กล้องดิจิตอล มีให้เลือก 2 สี: สีเงิน และ สีฟ้า',
-                    bodyColor: '#8FB8D8',
-                    colors: [
-                        { name: 'สีเงิน', hex: '#D6D9DF' },
-                        { name: 'สีฟ้า', hex: '#8FB8D8' }
-                    ],
-                    extraDayRate: 100,
-                    rates: { '1d': 279, '2d': 380, '3d': 430 }
-                },
-                {
-                    id: 'iphone5s',
-                    name: 'iPhone 5s',
-                    vibe: 'ไวบ์เรโทรสุดฮิต มีให้เลือก 2 สี: สีทอง และ สีเงิน',
-                    bodyColor: '#E5D3B3',
-                    colors: [
-                        { name: 'สีทอง', hex: '#E5D3B3' },
-                        { name: 'สีเงิน', hex: '#E5E7EB' }
-                    ],
-                    extraDayRate: 60,
-                    rates: { '1d': 99, '2d': 149, '3d': 199 }
-                },
-                {
-                    id: 'ixy31s',
-                    name: 'Canon Ixy 31s',
-                    vibe: 'สีทองแชมเปญหรูหรา ถ่ายแฟลชผิวโกลว์สวย',
-                    bodyColor: '#D4C29E',
-                    colors: [{ name: 'สีทองแชมเปญ', hex: '#D4C29E' }],
-                    extraDayRate: 110,
-                    rates: { '1d': 299, '2d': 390, '3d': 480 }
-                },
-                {
-                    id: 'powershots110',
-                    name: 'Canon powershot s110',
-                    vibe: 'คอมแพกต์ตัวเล็ก ถ่ายกลางคืนและแฟลชคมชัด',
-                    bodyColor: '#252629',
-                    colors: [{ name: 'สีดำ', hex: '#252629' }],
-                    extraDayRate: 110,
-                    rates: { '1d': 299, '2d': 390, '3d': 480 }
-                },
-                {
-                    id: 'ixy930is',
-                    name: 'Canon Ixy 930is',
-                    vibe: 'สีทองอุ่นละมุน ถ่ายคาเฟ่และดินเนอร์สวยมาก',
-                    bodyColor: '#C7A163',
-                    colors: [{ name: 'สีทองอุ่น', hex: '#C7A163' }],
-                    extraDayRate: 100,
-                    rates: { '1d': 279, '2d': 380, '3d': 430 }
-                },
-                {
-                    id: 'ixy920is',
-                    name: 'Canon Ixy 920is',
-                    vibe: 'บอดี้แชมเปญซิลเวอร์เรียบหรู สกินโทนอุ่นนวลตา',
-                    bodyColor: '#CFC8BC',
-                    colors: [{ name: 'สีแชมเปญซิลเวอร์', hex: '#CFC8BC' }],
-                    extraDayRate: 100,
-                    rates: { '1d': 279, '2d': 380, '3d': 430 }
-                },
-                {
-                    id: 'ixy910is',
-                    name: 'Canon Ixy 910is',
-                    vibe: 'เลนส์กว้างเก็บวิวครบ โทนละมุนวินเทจกำลังดี',
-                    bodyColor: '#C9CDD3',
-                    colors: [{ name: 'สีเงิน', hex: '#C9CDD3' }],
-                    extraDayRate: 100,
-                    rates: { '1d': 279, '2d': 380, '3d': 430 }
-                },
-                {
-                    id: 'ixy600f',
-                    name: 'Canon Ixy 600f',
-                    vibe: 'สีเงินอมชมพูละมุน ซูมได้ไกล 8x ถ่ายพอร์ตเทรตสวย',
-                    bodyColor: '#D6BFC4',
-                    colors: [{ name: 'สีชมพูโรสซิลเวอร์', hex: '#D6BFC4' }],
-                    extraDayRate: 100,
-                    rates: { '1d': 249, '2d': 320, '3d': 420 }
-                },
-                {
-                    id: 'ixy630f',
-                    name: 'Canon Ixy 630f',
-                    vibe: 'บอดี้สีชมพูซากุระหวานละมุน ซูมไกล 12x ถ่ายคาเฟ่ปัง',
-                    bodyColor: '#E5A8C7',
-                    colors: [{ name: 'สีชมพู', hex: '#E5A8C7' }],
-                    extraDayRate: 100,
-                    rates: { '1d': 249, '2d': 320, '3d': 420 }
-                },
-                {
-                    id: 'ixy420f',
-                    name: 'Canon Ixy 420f',
-                    vibe: 'บอดี้ดำบางเฉียบ พกง่าย ถ่ายคมชัดโทนละมุน',
-                    bodyColor: '#232428',
-                    colors: [{ name: 'สีดำ', hex: '#232428' }],
-                    extraDayRate: 100,
-                    rates: { '1d': 249, '2d': 320, '3d': 420 }
-                },
-                {
-                    id: 'ixus80is',
-                    name: 'Canon Ixus 80is',
-                    vibe: 'บอดี้เงินคลาสสิก โทนผิวละมุนใสๆ ถ่ายคาเฟ่สวย',
-                    bodyColor: '#D4D7DC',
-                    colors: [{ name: 'สีเงิน', hex: '#D4D7DC' }],
-                    extraDayRate: 100,
-                    rates: { '1d': 249, '2d': 320, '3d': 420 }
-                },
-                {
-                    id: 'ixus105',
-                    name: 'Canon Ixus 105',
-                    vibe: 'สีเงินคลีนๆ ใช้งานง่าย ถ่ายคนผิวเนียนสว่างใส',
-                    bodyColor: '#C5CBD3',
-                    colors: [{ name: 'สีเงิน', hex: '#C5CBD3' }],
-                    extraDayRate: 100,
-                    rates: { '1d': 249, '2d': 320, '3d': 420 }
-                },
-                {
-                    id: 'powershota2500',
-                    name: 'Canon powershot a2500',
-                    vibe: 'บอดี้สีแดงสดใส น้ำหนักเบา ใช้งานง่าย โทนสีน่ารัก',
-                    bodyColor: '#D9385A',
-                    colors: [{ name: 'สีแดง', hex: '#D9385A' }],
-                    extraDayRate: 80,
-                    rates: { '1d': 169, '2d': 259, '3d': 320 }
-                },
-                {
-                    id: 'samsung120pl',
-                    name: 'Samsung 120pl',
-                    vibe: 'บอดี้สีม่วงสุดคิวท์ ราคาน่ารัก ถ่ายโทนฟิล์มสดใส',
-                    bodyColor: '#5B2E7A',
-                    colors: [{ name: 'สีม่วง', hex: '#5B2E7A' }],
-                    extraDayRate: 80,
-                    rates: { '1d': 169, '2d': 259, '3d': 320 }
-                },
-                {
-                    id: 'ipodtouch7',
-                    name: 'iPod touch 7',
-                    vibe: 'พกพาง่ายบางเบา ถ่ายรูปและวิดีโอย้อนยุคสุดเก๋',
-                    bodyColor: '#DFC59F',
-                    colors: [{ name: 'สีทอง', hex: '#DFC59F' }],
-                    extraDayRate: 80,
-                    rates: { '1d': 159, '2d': 229, '3d': 299 }
-                }
-            ];
+    {
+        id: 'ixy30s',
+        name: 'Canon Ixy 30s',
+        vibe: 'ดีไซน์สปอร์ตโค้งมน มีให้เลือก 2 สี: สีเงิน และ สีแดง',
+        bodyColor: '#C91D2E',
+        colors: [
+            { name: 'สีเงิน', hex: '#D4D8DF' },
+            { name: 'สีแดง', hex: '#C91D2E' }
+        ],
+        extraDayRate: 150,
+        rates: { '1d': 299, '2d': 390, '3d': 480 }
+    },
+    {
+        id: 'ixy10s',
+        name: 'Canon Ixy 10s',
+        vibe: 'บอดี้พาสเทลละมุน มีให้เลือก 2 สี: สีเงิน และ สีชมพู',
+        bodyColor: '#D2B5D8',
+        colors: [
+            { name: 'สีเงิน', hex: '#D6D9DF' },
+            { name: 'สีชมพู', hex: '#D2B5D8' }
+        ],
+        extraDayRate: 150,
+        rates: { '1d': 299, '2d': 390, '3d': 480 }
+    },
+    {
+        id: 'ixy31s',
+        name: 'Canon Ixy 31s',
+        vibe: 'สีทองแชมเปญหรูหรา ถ่ายแฟลชผิวโกลว์สวย',
+        bodyColor: '#D4C29E',
+        colors: [{ name: 'สีทองแชมเปญ', hex: '#D4C29E' }],
+        extraDayRate: 150,
+        rates: { '1d': 299, '2d': 390, '3d': 480 }
+    },
+    {
+        id: 'powershots110',
+        name: 'Canon powershot s110',
+        vibe: 'คอมแพกต์ตัวเล็ก ถ่ายกลางคืนและแฟลชคมชัด',
+        bodyColor: '#252629',
+        colors: [{ name: 'สีดำ', hex: '#252629' }],
+        extraDayRate: 150,
+        rates: { '1d': 299, '2d': 390, '3d': 480 }
+    },
+    {
+        id: 'ixy510is',
+        name: 'Canon Ixy 510is',
+        vibe: 'โทนละมุนสไตล์กล้องดิจิตอล มีให้เลือก 2 สี: สีเงิน และ สีฟ้า',
+        bodyColor: '#8FB8D8',
+        colors: [
+            { name: 'สีเงิน', hex: '#D6D9DF' },
+            { name: 'สีฟ้า', hex: '#8FB8D8' }
+        ],
+        extraDayRate: 150,
+        rates: { '1d': 279, '2d': 380, '3d': 430 }
+    },
+    {
+        id: 'ixy930is',
+        name: 'Canon Ixy 930is',
+        vibe: 'สีทองอุ่นละมุน ถ่ายคาเฟ่และดินเนอร์สวยมาก',
+        bodyColor: '#C7A163',
+        colors: [{ name: 'สีทองอุ่น', hex: '#C7A163' }],
+        extraDayRate: 150,
+        rates: { '1d': 279, '2d': 380, '3d': 430 }
+    },
+    {
+        id: 'ixy920is',
+        name: 'Canon Ixy 920is',
+        vibe: 'บอดี้แชมเปญซิลเวอร์เรียบหรู สกินโทนอุ่นนวลตา',
+        bodyColor: '#CFC8BC',
+        colors: [{ name: 'สีแชมเปญซิลเวอร์', hex: '#CFC8BC' }],
+        extraDayRate: 150,
+        rates: { '1d': 279, '2d': 380, '3d': 430 }
+    },
+    {
+        id: 'ixy910is',
+        name: 'Canon Ixy 910is',
+        vibe: 'เลนส์กว้างเก็บวิวครบ โทนละมุนวินเทจกำลังดี',
+        bodyColor: '#C9CDD3',
+        colors: [{ name: 'สีเงิน', hex: '#C9CDD3' }],
+        extraDayRate: 150,
+        rates: { '1d': 279, '2d': 380, '3d': 430 }
+    },
+    {
+        id: 'ixy600f',
+        name: 'Canon Ixy 600f',
+        vibe: 'สีเงินอมชมพูละมุน ซูมได้ไกล 8x ถ่ายพอร์ตเทรตสวย',
+        bodyColor: '#D6BFC4',
+        colors: [{ name: 'สีชมพูโรสซิลเวอร์', hex: '#D6BFC4' }],
+        extraDayRate: 150,
+        rates: { '1d': 249, '2d': 320, '3d': 420 }
+    },
+    {
+        id: 'ixy630f',
+        name: 'Canon Ixy 630f',
+        vibe: 'บอดี้สีชมพูซากุระหวานละมุน ซูมไกล 12x ถ่ายคาเฟ่ปัง',
+        bodyColor: '#E5A8C7',
+        colors: [{ name: 'สีชมพู', hex: '#E5A8C7' }],
+        extraDayRate: 150,
+        rates: { '1d': 249, '2d': 320, '3d': 420 }
+    },
+    {
+        id: 'ixy420f',
+        name: 'Canon Ixy 420f',
+        vibe: 'บอดี้ดำบางเฉียบ พกง่าย ถ่ายคมชัดโทนละมุน',
+        bodyColor: '#232428',
+        colors: [{ name: 'สีดำ', hex: '#232428' }],
+        extraDayRate: 150,
+        rates: { '1d': 249, '2d': 320, '3d': 420 }
+    },
+    {
+        id: 'ixus80is',
+        name: 'Canon Ixus 80is',
+        vibe: 'บอดี้เงินคลาสสิก โทนผิวละมุนใสๆ ถ่ายคาเฟ่สวย',
+        bodyColor: '#D4D7DC',
+        colors: [{ name: 'สีเงิน', hex: '#D4D7DC' }],
+        extraDayRate: 150,
+        rates: { '1d': 249, '2d': 320, '3d': 420 }
+    },
+    {
+        id: 'ixus105',
+        name: 'Canon Ixus 105',
+        vibe: 'สีเงินคลีนๆ ใช้งานง่าย ถ่ายคนผิวเนียนสว่างใส',
+        bodyColor: '#C5CBD3',
+        colors: [{ name: 'สีเงิน', hex: '#C5CBD3' }],
+        extraDayRate: 150,
+        rates: { '1d': 249, '2d': 320, '3d': 420 }
+    },
+    {
+        id: 'powershota2500',
+        name: 'Canon powershot a2500',
+        vibe: 'บอดี้สีแดงสดใส น้ำหนักเบา ใช้งานง่าย โทนสีน่ารัก',
+        bodyColor: '#D9385A',
+        colors: [{ name: 'สีแดง', hex: '#D9385A' }],
+        extraDayRate: 150,
+        rates: { '1d': 169, '2d': 259, '3d': 320 }
+    },
+    {
+        id: 'samsung120pl',
+        name: 'Samsung 120pl',
+        vibe: 'บอดี้สีม่วงสุดคิวท์ ราคาน่ารัก ถ่ายโทนฟิล์มสดใส',
+        bodyColor: '#5B2E7A',
+        colors: [{ name: 'สีม่วง', hex: '#5B2E7A' }],
+        extraDayRate: 150,
+        rates: { '1d': 169, '2d': 259, '3d': 320 }
+    },
+    {
+        id: 'ipodtouch7',
+        name: 'iPod touch 7',
+        vibe: 'พกพาง่ายบางเบา ถ่ายรูปและวิดีโอย้อนยุคสุดเก๋',
+        bodyColor: '#DFC59F',
+        colors: [{ name: 'สีทอง', hex: '#DFC59F' }],
+        extraDayRate: 150,
+        rates: { '1d': 159, '2d': 229, '3d': 299 }
+    },
+    {
+        id: 'iphone5s',
+        name: 'iPhone 5s',
+        vibe: 'ไวบ์เรโทรสุดฮิต มีให้เลือก 2 สี: สีทอง และ สีเงิน',
+        bodyColor: '#E5D3B3',
+        colors: [
+            { name: 'สีทอง', hex: '#E5D3B3' },
+            { name: 'สีเงิน', hex: '#E5E7EB' }
+        ],
+        extraDayRate: 150,
+        rates: { '1d': 99, '2d': 149, '3d': 199 }
+    }
+];
 
             function deduplicateCameras(list) {
                 const seenIds = new Set();
