@@ -1215,7 +1215,7 @@
 
                 box.innerHTML = PACKAGES.map(pkg => {
                     const active = pkg.id === selectedPackageId;
-                    const priceLbl = pkg.id === 'custom' ? `+${cam.extraDayRate} ฿/วัน` : `${cam.rates[pkg.id]} ฿`;
+                    const priceLbl = pkg.id === 'custom' ? `+150 ฿/วัน` : `${cam.rates[pkg.id]} ฿`;
                     return `
                         <button type="button" onclick="window.choosePackage('${pkg.id}')"
                             class="p-2 rounded-xl border-2 text-center cursor-pointer ${
