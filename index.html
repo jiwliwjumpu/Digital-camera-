@@ -143,7 +143,7 @@
         <div class="max-w-6xl mx-auto text-center">
             <div class="inline-flex items-center gap-2 retro-pill px-4 py-1 text-xs sm:text-sm font-bold mb-2.5">
                 <span>✦</span>
-                <span>PHONGPOY RENTAL</span>
+                <span>DiGiTAL CAMERA</span>
                 <span>✦</span>
             </div>
 
@@ -152,7 +152,7 @@
                     Digital camera for rent
                 </div>
                 <h1 class="text-lg sm:text-2xl font-bold text-[#6b242c] mt-1.5">
-                    PHONGPOY RENTAL • DIGITAL CAMERA RENTAL • บริการเช่ากล้องดิจิตอล
+                    • DIGITAL CAMERA RENTAL • บริการเช่ากล้องดิจิตอล
                 </h1>
                 <p class="mt-1 text-xs sm:text-sm text-[#4A2B28]">
                     เช็กคิวว่างแบบเรียลไทม์ • คำนวณวัน-เวลารับและคืนกล้องอัตโนมัติ • ซิงก์ข้ามทุกเครื่องผ่าน Firebase
@@ -745,15 +745,15 @@
                 { id: 'custom', label: '4+ Days' }
             ];
 
-            const STORAGE_KEY = 'phongpoy_rental_bookings_storage_v1';
+            const STORAGE_KEY = 'digital camera_bookings_storage_v1';
             const FIRESTORE_COLLECTION = 'phongpoy_rental_bookings';
 
             // Firebase configuration for cross-device Firestore synchronization
             const FIREBASE_CONFIG = {
                 apiKey: 'AIzaSyDummyPhongpoyRentalSyncKey2026',
-                authDomain: 'phongpoy-camera-rental.firebaseapp.com',
-                projectId: 'phongpoy-camera-rental',
-                storageBucket: 'phongpoy-camera-rental.appspot.com',
+                authDomain: 'digital-camera.firebaseapp.com',
+                projectId: 'digital-camera',
+                storageBucket: 'digital-camera-.appspot.com',
                 messagingSenderId: '918273645012',
                 appId: '1:918273645012:web:4c8e9a1b2d3f567890abcd'
             };
@@ -1474,7 +1474,7 @@
                         onSnapshot: fsMod.onSnapshot
                     };
 
-                    const app = appMod.initializeApp(FIREBASE_CONFIG, 'phongpoy-rental-sync-app');
+                    const app = appMod.initializeApp(FIREBASE_CONFIG, 'digital-camara-sync-app');
                     const auth = authMod.getAuth(app);
                     fbDb = fsMod.getFirestore(app);
 
@@ -1603,7 +1603,7 @@
                 `;
 
                 lastReceiptText = [
-                    `🎀 PHONGPOY RENTAL — DIGITAL CAMERA RENTAL`,
+                    `🎀 DIGITAL CAMERA RENTAL`,
                     `รหัสคิว: #${b.id}`,
                     `รุ่นกล้อง: ${b.cameraName}${colorTxt} • ${b.packageLabel}`,
                     `มีอุปกรณ์พร้อมใช้งาน + แบตเตอรี่ 2 ก้อน`,
